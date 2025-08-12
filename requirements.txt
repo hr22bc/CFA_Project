@@ -1,0 +1,26 @@
+# Core libraries
+langchain
+openai
+faiss-cpu
+tiktoken
+pypdf
+pandas
+python-dotenv
+networkx
+matplotlib
+pyvis
+PyMuPDF
+# Optional: Streamlit for UI
+streamlit
+
+# Optional: Visualization for graphs
+graphviz
+
+# Required if using HuggingFace embeddings (optional alternative to OpenAI)
+sentence-transformers
+
+# Required for vector store persistence
+joblib
+
+# If you plan to parse tables or complex PDFs (optional)
+pdfplumber
