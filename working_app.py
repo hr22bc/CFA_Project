@@ -282,14 +282,7 @@ if st.session_state.mapped_json:
 else:
     st.info("ℹ️ No previously extracted structure found.")
 
-# with st.expander("View Knowledge Graph"):
-#     try:
-#         with open("/home/ubuntu/CFA_project/full_kg.html", "r", encoding="utf-8") as f:
-#             kg_html = f.read()
-#         # Bigger and full width KG
-#         st.components.v1.html(kg_html, height=900, width=1000, scrolling=True)
-#     except FileNotFoundError:
-#         st.warning("⚠️ KG HTML file not found. Please generate it first.")
+
 
 ##############LO Selection ###############
 if st.session_state.flattened_df is not None:
